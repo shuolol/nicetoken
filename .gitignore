@@ -31,4 +31,4 @@ data/
 .gopath
 DockerFile
 docker-compose.yml
-README*
+
