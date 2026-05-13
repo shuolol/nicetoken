@@ -389,7 +389,7 @@ const renderOperations = (
             }
           }}
         >
-          {t('聊天')}
+          {t('应用')}
         </Button>
         <Dropdown trigger='click' position='bottomRight' menu={chatsArray}>
           <Button

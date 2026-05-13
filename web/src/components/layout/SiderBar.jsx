@@ -208,7 +208,7 @@ const SiderBar = ({ onNavigate = () => {} }) => {
         to: '/playground',
       },
       {
-        text: t('聊天'),
+        text: t('应用'),
         itemKey: 'chat',
         items: chatItems,
       },

@@ -135,10 +135,10 @@ const PaymentConfirmModal = ({
                             color='#07C160'
                           />
                         ) : payMethod.type === 'stripe' ? (
-                          <SiStripe
+                          <SiAlipay
                             className='mr-2'
                             size={16}
-                            color='#635BFF'
+                            color='#1677FF'
                           />
                         ) : (
                           <CreditCard
